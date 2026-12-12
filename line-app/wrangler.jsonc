@@ -32,7 +32,7 @@
     "FACEBOOK_URL": "https://www.facebook.com/innow.co.th",
     "REQUIRE_FRIEND": "true",
     // Quote requests are copied server-to-server to the website's contact endpoint (it emails ask@innow.co.th). Empty disables.
-    "INQUIRY_FORWARD_URL": "https://innow.co.th/api/contact"
+    "INQUIRY_FORWARD_URL": "https://www.innow.co.th/api/contact"
   },
   // Custom domain: Cloudflare creates the DNS record and certificate (the innow.co.th zone is on this account).
   // workers_dev must stay true: the LINE MINI App endpoint points at the workers.dev URL until it is switched to the custom domain.
